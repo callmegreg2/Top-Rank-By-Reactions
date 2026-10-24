@@ -1,6 +1,6 @@
 # Top-Rank-By-Reactions
 
-**Version:** 0.0.8  
+**Version:** 0.0.9  
 **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
 A Discourse plugin that features the most reacted replies in regular topics directly beneath the original post (Post #1), while preserving the original chronological timeline and context across the entire topic stream.
@@ -52,7 +52,7 @@ hooks:
     - exec:
         cd: $home/plugins
         cmd:
-          - git clone https://github.com/dthirdfatpig/Top-Rank-By-Reactions.git
+          - git clone https://github.com/callmegreg2/Top-Rank-By-Reactions.git
 ```
 
 Rebuild your Discourse container:
